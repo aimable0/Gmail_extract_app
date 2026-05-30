@@ -1,0 +1,5 @@
+# Building a simple website with for book collection using data from email
+1. get the ids of all emails
+2. use the ids to get books sent to different people
+3. format the data and store in a json file.
+
